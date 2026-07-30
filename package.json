@@ -1,0 +1,53 @@
+{
+  "name": "panda-solutions-website",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext build",
+    "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
+    "build:static": "next build",
+    "start:static": "npx serve out",
+    "verify:static": "node scripts/verify-static-only.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/content.test.mjs tests/whatsapp.test.mjs",
+    "test:static": "node --test tests/static-output.test.mjs",
+    "test:browser": "node scripts/browser-qa.mjs",
+    "test:e2e": "node scripts/browser-qa.mjs",
+    "test:a11y": "node scripts/browser-qa.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next --ignore-pattern out",
+    "check": "npm run verify:static && npm run lint && npm run typecheck && npm run test && npm run build:static && npm run test:static && npm run build"
+  },
+  "dependencies": {
+    "next": "16.2.12",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.12",
+    "playwright": "^1.62.0",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.0.13",
+    "wrangler": "4.92.0"
+  },
+  "overrides": {
+    "postcss": "8.5.18",
+    "sharp": "0.35.0"
+  },
+  "type": "module"
+}
