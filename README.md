@@ -22,6 +22,7 @@ npm run lint
 npm run typecheck
 npm test
 npm run build:static
+npm run build:vercel
 npm run build
 ```
 
@@ -39,4 +40,6 @@ npm run build
 
 ## Deployment
 
-The project is linked to Sites through `.openai/hosting.json`. Deploy the exact validated source and saved Sites version. Use the previous saved version for rollback.
+- Vercel uses `vercel.json`, which overrides the package default with `npm run build:vercel`. This runs the native Next.js build and creates the `.next/` directory expected by Vercel.
+- Do not override Vercel's Output Directory with `dist/` or `out/`; keep the Next.js framework default.
+- The project remains linked to Sites through `.openai/hosting.json`. `npm run build` retains the vinext/Sites packaging path.
