@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CircularMedia } from "@/components/CircularMedia";
+import { ConnectedSystemStage } from "@/components/ConnectedSystemStage";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { company } from "@/content/company";
 import { createMetadata, pageSeo } from "@/content/pages";
@@ -40,19 +41,19 @@ export default function Home() {
       />
 
       <section className="home-hero">
-        <div className="home-hero-copy reveal">
+        <div className="home-hero-copy">
           <p className="eyebrow">Software. Learning. AI.</p>
           <h1>
-            Build what your organisation <em>needs next.</em>
+            Build what <em>comes next.</em>
           </h1>
           <p>
-            PANDA Solutions creates digital products, learning experiences,
-            connected systems and AI-enabled workflows for schools and businesses.
+            One partner for digital products, learning experiences, connected
+            systems and AI workflows.
           </p>
           <div className="hero-actions">
             <Link className="button button-primary" href="#solutions">
               <span>Explore solutions</span>
-              <span className="button-arrow" aria-hidden="true">↓</span>
+              <span className="button-arrow" aria-hidden="true">↘</span>
             </Link>
             <WhatsAppLink
               label="Chat on WhatsApp"
@@ -64,22 +65,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="home-hero-system reveal reveal-delay" aria-label="Connected learning, software and AI system">
-          <div className="system-ring system-ring-one" aria-hidden="true" />
-          <div className="system-ring system-ring-two" aria-hidden="true" />
-          <div className="system-core">
-            <Image
-              src="/images/brand/connected-system.webp"
-              alt="Connected physical discs, pathways and devices representing one integrated system"
-              fill
-              priority
-              sizes="(max-width: 768px) 88vw, 48vw"
-            />
-          </div>
-          <span className="system-label system-label-learning">Learning</span>
-          <span className="system-label system-label-software">Software</span>
-          <span className="system-label system-label-ai">AI</span>
-        </div>
+        <ConnectedSystemStage />
       </section>
 
       <section className="audience-section" id="solutions">
@@ -169,9 +155,9 @@ export default function Home() {
           <p>A practical path for shaping the right system without adding unnecessary complexity.</p>
         </div>
         <ol className="approach-track">
-          {approach.map(([title, copy], index) => (
+          {approach.map(([title, copy]) => (
             <li key={title}>
-              <span className="approach-marker">{index + 1}</span>
+              <span className="approach-marker" aria-hidden="true" />
               <h3>{title}</h3>
               <p>{copy}</p>
             </li>
@@ -185,7 +171,7 @@ export default function Home() {
         <h2>Tell us what your organisation needs next.</h2>
         <div className="closing-actions">
           <WhatsAppLink
-            label="Start on WhatsApp"
+            label="Chat on WhatsApp"
             topic="a PANDA Solutions requirement"
             sourcePage="Home"
             placement="contact"

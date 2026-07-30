@@ -22,7 +22,8 @@ test("exports every required public route", async () => {
 
 test("renders meaningful static HTML without the starter marker", async () => {
   const html = await readFile(path.join(process.cwd(), "out", "index.html"), "utf8");
-  assert.match(html, /Build what your organisation/);
+  assert.match(html, /Build what/);
+  assert.match(html, /comes next\./);
   assert.match(html, /PANDA Solutions/);
   assert.doesNotMatch(html, /codex-preview/);
   assert.doesNotMatch(html, /Your site is taking shape/);

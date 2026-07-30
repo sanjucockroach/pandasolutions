@@ -1,101 +1,118 @@
-# PANDA Solutions website design direction
+# PANDA Solutions design system
 
 ## Direction
 
-A confident systems-editorial experience using circular portals and connected orbit paths to help school and business decision-makers recognise their requirement and begin a contextual WhatsApp conversation.
+A capable, optimistic systems-editorial experience that uses living orbital relationships to help school and business leaders see how learning, software and AI can work as one useful system.
 
-Design read: a professional-services and learning-product site for school leaders, founders, product leaders and operations teams. It uses a contemporary editorial language rather than generic SaaS chrome.
+Design read: a professional-services and learning-product site for school leaders, founders, product leaders and operations teams. It uses a high-craft editorial language with one spatial signature rather than generic SaaS chrome.
 
 Design dials:
 
 - Design variance: 8/10
-- Motion intensity: 5/10
+- Motion intensity: 7/10
 - Visual density: 4/10
 
-## Evidence and constraints
+## Product truth
 
-Sources are the approved PRD, TRD and Master Playbook in the parent project folder. No approved logo, brochure, customer proof, testimonial, domain or production photography was supplied. The provisional wordmark, favicon and generated imagery are therefore explicitly replaceable.
+The primary conversion is a contextual WhatsApp conversation. The site must make the two audiences obvious, explain the approved service scope, and reduce doubt without invented metrics, customers, testimonials, pricing or endorsements.
 
-The product is a no-backend, no-database static website. WhatsApp is the primary conversion. All factual copy stays within the approved service scope.
+The implementation stays server-rendered and static except for three focused client islands: the contextual contact composer, the floating WhatsApp shortcut and the connected 3D hero system.
 
-## Reference adaptation
+## Reference decision
 
-Primary reference: Apple for product staging, decisive scale and the discipline of letting one visual carry a viewport.
+The complete local collection of 74 brand playbooks was compared before selecting references. The detailed comparison is recorded in `docs/brand-reference-analysis.md`.
 
-Secondary reference: IBM for systems clarity, flat information hierarchy and enterprise legibility.
+Primary reference: Mastercard for warm institutional confidence, circular media, orbit-and-trajectory composition, and the idea of services as a connected constellation.
+
+Secondary reference: Apple for decisive staging, physical response, critically damped motion and restraint around conversion controls.
 
 Borrowed:
 
-- large, direct hierarchy;
-- controlled white space;
-- product or context staged as the dominant media;
-- visible systems logic.
+- orbital composition that makes relationships visible;
+- media treated as circular windows rather than rectangular card decoration;
+- one dominant spatial moment per viewport;
+- physical, interruptible response with immediate press feedback;
+- generous staging around the primary action.
 
 Transformed:
 
-- Apple-style circular product staging becomes PANDA orbit portals;
-- IBM-style systems thinking becomes a connected learning, software and AI pathway;
-- both are recoloured and re-shaped through PANDA navy, teal and orange.
+- Mastercard-style trajectories become PANDA pathways connecting learning, software and AI;
+- Apple-style product staging becomes a live system with service-specific context;
+- the full visual language uses PANDA navy, teal, orange and existing editorial imagery;
+- proprietary fonts, logos and signature brand components are not reproduced.
 
 Rejected:
 
-- Apple or IBM brand signatures;
-- dark chrome;
-- square enterprise grids as the dominant visual;
-- decorative gradients, glass effects and fake product dashboards.
+- Mastercard red-and-yellow identity and Priceless brand language;
+- Apple product-tile imitation and branded glass treatments;
+- generic blue SaaS bento recommendations from the UI database;
+- dark AI gradients, random floating spheres, fake dashboards and decorative 3D;
+- multi-library scroll choreography.
 
 ## Visual system
 
-Canvas is white. Navy carries headings and primary actions. Teal carries connection and response. Orange marks learning, decision points and orbit nodes. Blue, green and violet are used only as content accents where the PRD assigns them.
+Canvas is a cool mineral white. Deep navy is the primary ink and action surface. Teal represents connection and operational flow. Orange marks learning and important decision points. Pale mineral surfaces provide depth without changing the page theme.
 
-Manrope is the display face. Inter is the reading and interface face. Body measure is kept near 55-75 characters. Display text uses controlled fluid scaling.
+The display and reading system uses local, dependency-free system typography with controlled optical tracking. Display sizes are dense and confident; reading text stays near 55-72 characters.
 
-The primary shape grammar is circular media and pill-shaped actions. Narrative surfaces use 20-24px corners. Decorative orbit circles never resemble controls.
+The shape grammar has three roles:
 
-## Page composition
+- circular portals for media and connected-system objects;
+- 18-28px editorial surfaces for grouped content;
+- full-pill action controls only.
 
-Home moves through an asymmetric spatial hero, paired audience stages, a capability orbit, product spotlight, dark process stage and quiet final decision.
+The orbit motif must communicate relationship. It is not repeated as empty decoration.
 
-Vertical service pages use a visible connected path. Every service keeps the same logical reading order while spatial treatment varies through the sequence.
+## Spatial hero
 
-NCERT Deck uses a product stage, an oversized Classes 6-10 statement, an asymmetric benefit composition, an editorial gallery, a three-step exploration path and restrained FAQ.
+The home hero contains one isolated React 19 WebGL scene. A central PANDA body connects three service bodies for learning, software and AI. Pointer movement applies a repulsive force to each body, while spring and drag forces return the system to equilibrium.
 
-Contact pairs selection and optional browser-only inputs with a live WhatsApp draft.
+Budget and fallback:
 
-## Images
+- `@react-three/fiber` 9 pairs with React 19;
+- Three.js is dynamically loaded in a client-only leaf;
+- device pixel ratio is capped at 1.4;
+- one ambient and one directional light;
+- simple generated geometry with no models or textures;
+- rendering pauses offscreen;
+- touch preserves vertical page scrolling;
+- reduced motion receives the existing static editorial image;
+- all meaning remains in semantic HTML outside the canvas.
 
-Generated editorial images show contemporary Indian school and business contexts, realistic skin tones, natural daylight and no visible third-party branding or legible fabricated interfaces. Each service has a distinct source crop. NCERT Deck images are not reused for unrelated business services.
+## Page sequence
 
-## Motion
+Home moves through:
 
-Motion level 5 uses one initial reveal, restrained orbit breathing and direct hover/press feedback. It communicates hierarchy and connection. It only animates transform and opacity and collapses to static under reduced motion.
+1. one promise and the living connected system;
+2. the school and business paths;
+3. a capability relationship map;
+4. the NCERT Deck product focus;
+5. the practical delivery path;
+6. one final decision.
+
+Service pages retain the approved route structure and content. Their connected journey uses sticky media, varied chapter geometry and explicit outcomes. NCERT Deck remains product-led. Contact remains an honest browser-only WhatsApp composer.
+
+## Motion system
+
+Motion explains connection, hierarchy, continuity or feedback.
+
+- Press: immediate scale to 0.97.
+- Interface transitions: 160-240ms, transform and opacity only.
+- Editorial entrances: 450-700ms where sequence clarifies hierarchy.
+- Spatial response: critically damped by default, with no decorative bounce.
+- Large continuous motion pauses outside the viewport.
+- Reduced motion removes translation, orbit breathing and WebGL motion while retaining clear state changes.
+
+No scroll hijacking, continuous React state updates, `transition: all`, auto-rotating product objects or motion that blocks navigation.
 
 ## Responsive behaviour
 
-Below 840px all asymmetric hero and service layouts become explicit single-column compositions. Logical DOM order remains copy, media, capabilities, outcome and CTA. The capability orbit simplifies in scale but keeps all six labels. The floating WhatsApp action becomes icon-sized and respects safe-area insets.
+Desktop uses a split spatial hero and offset editorial sections. Tablet reduces the 3D stage and preserves the two-audience distinction. Mobile becomes a deliberate single-column composition, removes nonessential orbit detail, keeps CTAs visible, maintains 44px targets and reserves stable media dimensions.
 
-## Accessibility and performance
+## Accessibility, performance and ethics
 
-Target: WCAG 2.2 AA. The site uses semantic landmarks, one H1 per page, a skip link, visible focus, persistent labels, 44px targets, text-based selection states and reduced-motion support.
+Target: WCAG 2.2 AA. Semantic landmarks, one H1 per route, skip navigation, visible focus, persistent labels, readable measures, 44px targets and full keyboard operation are required.
 
-Images reserve dimensions, use local WebP assets and lazy-load below the fold. Client code is limited to navigation state, the floating shortcut and the Contact Composer.
+Images reserve dimensions and use local WebP assets. Client components stay isolated. Core content and conversion remain available without WebGL or JavaScript.
 
-## Conversion and ethics
-
-WhatsApp is the primary action. Calls are secondary. No metrics, customers, partners, testimonials, endorsements, pricing or urgency are invented. Contact details remain in browser memory and are included only in a draft after the visitor chooses to continue.
-
-## Do
-
-- keep the audience split visible;
-- use precise, approved copy;
-- let one dominant element lead each viewport;
-- use orbit geometry as a system, not decoration alone;
-- keep WhatsApp context specific.
-
-## Do not
-
-- add robots, holographic AI, generic glows or fake dashboards;
-- publish a brochure link before a file is configured;
-- imply NCERT or government endorsement;
-- add social proof without approval;
-- add a backend, database, form action or analytics runtime.
+No metrics, customers, partners, testimonials, endorsements, urgency, government affiliation or compatibility claims may be invented. Brochure links remain disabled until approved files are configured.

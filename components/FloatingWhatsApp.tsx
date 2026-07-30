@@ -8,7 +8,7 @@ import { buildWhatsAppUrl, createWhatsAppMessage } from "@/lib/whatsapp";
 export function FloatingWhatsApp() {
   const [visible, setVisible] = useState(true);
   const pathname = usePathname();
-  if (!visible) return null;
+  if (!visible || pathname === "/contact/" || pathname === "/contact") return null;
 
   const href = buildWhatsAppUrl({
     number: company.whatsappNumber,

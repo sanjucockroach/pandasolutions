@@ -18,7 +18,7 @@ export function ServiceJourney({
           id={service.id}
           key={service.id}
         >
-          <div className="service-number" aria-hidden="true">{service.number}</div>
+          <div className="service-number" aria-hidden="true" />
           <div className="service-copy">
             <p className="service-eyebrow">{service.eyebrow}</p>
             <h2>{service.name}</h2>

@@ -33,7 +33,9 @@ export function WhatsAppLink({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`${label} on WhatsApp`}
+      aria-label={
+        label.toLowerCase().includes("whatsapp") ? label : `${label} on WhatsApp`
+      }
     >
       <span>{label}</span>
       <span className="button-arrow" aria-hidden="true">↗</span>

@@ -36,10 +36,10 @@ export default function AboutPage() {
       <section className="what-we-do">
         <h2>What PANDA does.</h2>
         <div className="what-grid">
-          <div><span>01</span><h3>Build digital experiences.</h3></div>
-          <div><span>02</span><h3>Connect systems and workflows.</h3></div>
-          <div><span>03</span><h3>Apply AI where it creates practical value.</h3></div>
-          <div><span>04</span><h3>Support implementation and improvement.</h3></div>
+          <div><h3>Build digital experiences.</h3></div>
+          <div><h3>Connect systems and workflows.</h3></div>
+          <div><h3>Apply AI where it creates practical value.</h3></div>
+          <div><h3>Support implementation and improvement.</h3></div>
         </div>
       </section>
 
@@ -52,9 +52,8 @@ export default function AboutPage() {
           </p>
         </div>
         <ol className="principles-list">
-          {principles.map(([title, copy], index) => (
+          {principles.map(([title, copy]) => (
             <li key={title}>
-              <span>{index + 1}</span>
               <div><h3>{title}</h3><p>{copy}</p></div>
             </li>
           ))}

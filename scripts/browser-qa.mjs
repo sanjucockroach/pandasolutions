@@ -69,6 +69,12 @@ try {
       }
       if (consoleErrors.length) failures.push(`${route} ${viewport.name}: console errors ${consoleErrors.join(" | ")}`);
       if (failedRequests.length) failures.push(`${route} ${viewport.name}: failed requests ${failedRequests.join(" | ")}`);
+      if (routeName === "home") {
+        const reducedCanvasCount = await page.locator(".connected-stage canvas").count();
+        if (reducedCanvasCount !== 0) {
+          failures.push(`${route} ${viewport.name}: WebGL canvas rendered despite reduced motion`);
+        }
+      }
 
       await page.evaluate(async () => {
         const total = document.documentElement.scrollHeight;
@@ -117,6 +123,55 @@ try {
       await context.close();
     }
   }
+
+  const motionContext = await browser.newContext({
+    viewport: { width: 1440, height: 1200 },
+    reducedMotion: "no-preference",
+  });
+  const motionPage = await motionContext.newPage();
+  const motionConsoleErrors = [];
+  const motionFailedRequests = [];
+  motionPage.on("console", (message) => {
+    if (message.type() === "error") motionConsoleErrors.push(message.text());
+  });
+  motionPage.on("requestfailed", (request) => {
+    if (request.method() !== "HEAD") {
+      motionFailedRequests.push(`${request.method()} ${request.url()}`);
+    }
+  });
+  await motionPage.goto(`${baseUrl}/`, {
+    waitUntil: "domcontentloaded",
+    timeout: 90_000,
+  });
+  await motionPage.waitForSelector(".connected-stage canvas", { timeout: 30_000 });
+  await motionPage.waitForFunction(
+    () => document.querySelector(".connected-stage")?.classList.contains("is-ready"),
+    undefined,
+    { timeout: 30_000 },
+  );
+  const hasWebGlContext = await motionPage.locator(".connected-stage canvas").evaluate((canvas) => {
+    if (!(canvas instanceof HTMLCanvasElement)) return false;
+    return Boolean(canvas.getContext("webgl2") || canvas.getContext("webgl"));
+  });
+  if (!hasWebGlContext) failures.push("Home motion: WebGL context was not available");
+  if (motionConsoleErrors.length) {
+    failures.push(`Home motion: console errors ${motionConsoleErrors.join(" | ")}`);
+  }
+  if (motionFailedRequests.length) {
+    failures.push(`Home motion: failed requests ${motionFailedRequests.join(" | ")}`);
+  }
+  const stageBox = await motionPage.locator(".connected-stage").boundingBox();
+  if (stageBox) {
+    await motionPage.mouse.move(stageBox.x + stageBox.width * 0.2, stageBox.y + stageBox.height * 0.35);
+    await motionPage.waitForTimeout(300);
+    await motionPage.mouse.move(stageBox.x + stageBox.width * 0.78, stageBox.y + stageBox.height * 0.68);
+  }
+  await motionPage.waitForTimeout(500);
+  await motionPage.screenshot({
+    path: path.join(outputDir, "home-motion-desktop.png"),
+    fullPage: false,
+  });
+  await motionContext.close();
 
   const contactContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const contact = await contactContext.newPage();

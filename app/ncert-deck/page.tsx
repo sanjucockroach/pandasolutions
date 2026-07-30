@@ -69,7 +69,6 @@ export default function NcertDeckPage() {
         <div className="benefit-grid">
           {benefits.map(([title, copy], index) => (
             <article className={`benefit benefit-${index + 1}`} key={title}>
-              <span>{index + 1}</span>
               <h3>{title}</h3>
               <p>{copy}</p>
             </article>
@@ -111,7 +110,7 @@ export default function NcertDeckPage() {
           <div><strong>Decide</strong><p>Confirm whether the format fits the school’s requirement.</p></div>
         </div>
         <WhatsAppLink
-          label="Request a conversation"
+          label="Ask about NCERT Deck"
           topic="an NCERT Deck demonstration"
           audience="schools-edtech"
           sourcePage="NCERT Deck"
