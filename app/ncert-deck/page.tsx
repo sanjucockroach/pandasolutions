@@ -38,8 +38,8 @@ export default function NcertDeckPage() {
         title="A clearer way to learn, revisit and revise."
         copy="NCERT Deck brings classroom-ready structure to learning for Classes 6-10."
         image={{
-          src: "/images/ncert-deck/deck-product.webp",
-          alt: "Colourful classroom-ready physical learning deck",
+          src: "/images/ncert-deck/ncert-deck-class-8.webp",
+          alt: "NCERT Class 8 Deck product boxes with illustrated subject revision cards",
         }}
         accent="orange"
         cta="Ask about NCERT Deck"
@@ -79,16 +79,16 @@ export default function NcertDeckPage() {
       <section className="deck-gallery">
         <div className="gallery-main">
           <Image
-            src="/images/ncert-deck/deck-product.webp"
-            alt="Colourful physical learning decks and illustrated study cards"
+            src="/images/ncert-deck/ncert-deck-class-8.webp"
+            alt="NCERT Class 8 Deck product boxes with illustrated subject revision cards"
             fill
             sizes="(max-width: 768px) 94vw, 60vw"
           />
         </div>
         <div className="gallery-secondary">
           <Image
-            src="/images/schools/ncert-deck-learning.webp"
-            alt="Teacher and students exploring learning cards together"
+            src="/images/ncert-deck/ncert-deck-class-8.webp"
+            alt="NCERT Class 8 Deck product boxes with illustrated subject revision cards"
             fill
             sizes="(max-width: 768px) 94vw, 34vw"
           />

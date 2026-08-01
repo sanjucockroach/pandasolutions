@@ -85,8 +85,8 @@ export default function Home() {
               <strong>Explore the school ecosystem <i aria-hidden="true">→</i></strong>
             </div>
             <CircularMedia
-              src="/images/schools/ncert-deck-learning.webp"
-              alt="Teacher and students using classroom learning cards"
+              src="/images/ncert-deck/ncert-deck-class-8.webp"
+              alt="NCERT Class 8 Deck product boxes with illustrated subject revision cards"
               accent="orange"
               size="md"
             />
@@ -130,8 +130,8 @@ export default function Home() {
         <div className="ncert-product-stage">
           <span className="ncert-class">Classes 6-10</span>
           <Image
-            src="/images/ncert-deck/deck-product.webp"
-            alt="Colourful classroom-ready physical learning deck"
+            src="/images/ncert-deck/ncert-deck-class-8.webp"
+            alt="NCERT Class 8 Deck product boxes with illustrated subject revision cards"
             fill
             sizes="(max-width: 768px) 90vw, 48vw"
           />

@@ -14,8 +14,8 @@ export default function SchoolsEdtechPage() {
         title="The connected school starts here."
         copy="Learning content, school systems, digital experiences and AI support, designed around the way your institution works."
         image={{
-          src: "/images/schools/ncert-deck-learning.webp",
-          alt: "Teacher and students using colourful classroom learning cards",
+          src: "/images/ncert-deck/ncert-deck-class-8.webp",
+          alt: "NCERT Class 8 Deck product boxes with illustrated subject revision cards",
         }}
         accent="orange"
         cta="Discuss your school requirement"

@@ -31,8 +31,8 @@ export const schoolServices: readonly Service[] = [
     outcome: "A practical format that can sit alongside teacher-led instruction.",
     accent: "orange",
     image: {
-      src: "/images/schools/ncert-deck-learning.webp",
-      alt: "Teacher and secondary-school students exploring colourful learning cards",
+      src: "/images/ncert-deck/ncert-deck-class-8.webp",
+      alt: "NCERT Class 8 Deck product boxes with illustrated subject revision cards",
     },
     ctaLabel: "Ask about NCERT Deck",
     whatsappTopic: "NCERT Deck",
